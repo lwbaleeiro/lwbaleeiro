@@ -1,10 +1,10 @@
 ### Hi, I'm Luan
 
-DevOps Engineer with 3+ years working on cloud infrastructure, automation, and platform engineering — backed by 6+ years in backend development.
+DevOps Engineer with 4+ years working on cloud infrastructure, automation, and platform engineering. Backed by 6+ years in backend development.
 I design and maintain Azure infrastructure at scale. Day-to-day that means CI/CD pipelines on Azure DevOps, IaC with Terraform, container orchestration with Kubernetes and ArgoCD, and a wide range of Azure services: Databricks, Data Factory, Event Hubs, RabbitMQ, Networking, Storages, Key Vault, and Azure Monitor etc.
 I work closely with DataOps and Development teams to optimize pipelines, troubleshoot infrastructure issues, and make deployments more reliable. Having been a developer myself makes those conversations easier.
 
-Right now I'm directing my focus toward Cloud Governance — RBAC, policy enforcement, compliance.
+Right now I'm directing my focus toward Cloud Governance, RBAC, policy enforcement, compliance.
 
 ---
 
